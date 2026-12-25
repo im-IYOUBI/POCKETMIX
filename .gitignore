@@ -1,0 +1,23 @@
+# Local library, queue history, tools and backups
+/.work/
+/Phone Music/
+*.csv
+*.m3u
+*.m3u8
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.opus
+*.wav
+*.aac
+*.webm
+*.zip
+*.exe
+*.log
+.env
+.env.*
+*.pem
+node_modules/
+Thumbs.db
+desktop.ini
